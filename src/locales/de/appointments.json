@@ -224,5 +224,13 @@
     "nextPeriod": "Nächster Zeitraum",
     "choosePeriod": "Zeitraum wählen",
     "tomorrow": "Morgen"
+  },
+  "reschedule": {
+    "title": "Termin verschieben",
+    "start": "Neuer Beginn",
+    "duration": "Dauer (Min.)",
+    "doctor": "Arzt",
+    "submit": "Verschieben",
+    "saving": "Speichern…"
   }
 }

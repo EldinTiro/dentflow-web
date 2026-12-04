@@ -225,5 +225,13 @@
     "nextPeriod": "Sljedeći period",
     "choosePeriod": "Odaberi period",
     "tomorrow": "Sutra"
+  },
+  "reschedule": {
+    "title": "Pomjeri termin",
+    "start": "Novi početak",
+    "duration": "Trajanje (min)",
+    "doctor": "Doktor",
+    "submit": "Pomjeri",
+    "saving": "Spremanje…"
   }
 }
