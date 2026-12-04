@@ -224,5 +224,13 @@
     "nextPeriod": "Next period",
     "choosePeriod": "Choose a period",
     "tomorrow": "Tomorrow"
+  },
+  "reschedule": {
+    "title": "Reschedule appointment",
+    "start": "New start",
+    "duration": "Length (min)",
+    "doctor": "Doctor",
+    "submit": "Reschedule",
+    "saving": "Saving…"
   }
 }
